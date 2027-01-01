@@ -94,4 +94,6 @@ To https://github.com/davo937/terminal-logs.git
  * [new branch]      main -> main
 branch 'main' set up to track 'origin/main'.
 [1m[7m%[27m[1m[0m                                                                                          [2] 31674
-[0m[27m[24m[Jdavo937@davo937s-Air .terminal-logs % [K[?2004h
+[0m[27m[24m[Jdavo937@davo937s-Air .terminal-logs % [K[?2004h
+[2]  + exit 1     ( printf "$ %s\n%s\n" "$LAST_CMD" "$(cat "$LOG_FILE")" > "$LOG_FILE"; cd ; gi)
+[0m[27m[24m[Jdavo937@davo937s-Air .terminal-logs % [K
