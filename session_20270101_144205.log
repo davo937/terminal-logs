@@ -80,4 +80,13 @@
 [2] 30957
 [0m[27m[24m[Jdavo937@davo937s-Air ~ % [K[?2004h
 [2]  + exit 128   ( printf "$ %s\n%s\n" "$LAST_CMD" "$(cat "$LOG_FILE")" > "$LOG_FILE"; cd ; gi)
-[0m[27m[24m[Jdavo937@davo937s-Air ~ % [K
+[0m[27m[24m[Jdavo937@davo937s-Air ~ % [K[7mcd ~/.terminal-logs && gh auth setup-git && git branch -M main &&[7m [7mgit status && git push -u origin main --force[27m[K
+[K[A[A[25C[27mc[27md[27m [27m~[27m/[27m.[27mt[27me[27mr[27mm[27mi[27mn[27ma[27ml[27m-[27ml[27mo[27mg[27ms[27m [27m&[27m&[27m [27mg[27mh[27m [27ma[27mu[27mt[27mh[27m [27ms[27me[27mt[27mu[27mp[27m-[27mg[27mi[27mt[27m [27m&[27m&[27m [27mg[27mi[27mt[27m [27mb[27mr[27ma[27mn[27mc[27mh[27m [27m-[27mM[27m [27mm[27ma[27mi[27mn[27m [27m&[27m& [27mg[27mi[27mt[27m [27ms[27mt[27ma[27mt[27mu[27ms[27m [27m&[27m&[27m [27mg[27mi[27mt[27m [27mp[27mu[27ms[27mh[27m [27m-[27mu[27m [27mo[27mr[27mi[27mg[27mi[27mn[27m [27mm[27ma[27mi[27mn[27m [27m-[27m-[27mf[27mo[27mr[27mc[27me[1B[K[?2004l
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   latest.log
+	modified:   session_20270101_144205.log
+
+no changes added to commit (use "git add" and/or "git commit -a")
