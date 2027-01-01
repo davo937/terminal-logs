@@ -36,4 +36,37 @@
 [K
 [7msource ~/.zshrc[27m[K
 [K[37A[27mi[27mf[27m [27m[[27m [27m-[27mz[27m [27m"[27m$[27mS[27mC[27mR[27mI[27mP[27mT[27m_[27mR[27mE[27mC[27mO[27mR[27mD[27mI[27mN[27mG[27m"[27m [27m][27m;[27m [27mt[27mh[27me[27mn[1B[27m [27m [27m [27m [27me[27mx[27mp[27mo[27mr[27mt[27m [27mS[27mC[27mR[27mI[27mP[27mT[27m_[27mR[27mE[27mC[27mO[27mR[27mD[27mI[27mN[27mG[27m=[27m1[1B[27m [27m [27m [27m [27mL[27mO[27mG[27m_[27mD[27mI[27mR[27m=[27m"[27m$[27mH[27mO[27mM[27mE[27m/[27m.[27mt[27me[27mr[27mm[27mi[27mn[27ma[27ml[27m-[27ml[27mo[27mg[27ms[27m"[1B[27m [27m [27m [27m [27mL[27mO[27mG[27m_[27mF[27mI[27mL[27mE[27m=[27m"[27m$[27mL[27mO[27mG[27m_[27mD[27mI[27mR[27m/[27ml[27ma[27mt[27me[27ms[27mt[27m.[27ml[27mo[27mg[27m"[2B[27m [27m [27m [27m [27m([1B[27m [27m [27m [27m [27m [27m [27m [27m [27mL[27mA[27mS[27mT[27m_[27mS[27mI[27mZ[27mE[27m=[27m0[1B[27m [27m [27m [27m [27m [27m [27m [27m [27mw[27mh[27mi[27ml[27me[27m [27mk[27mi[27ml[27ml[27m [27m-[27m0[27m [27m$[27m$[27m [27m2[27m>[27m/[27md[27me[27mv[27m/[27mn[27mu[27ml[27ml[27m;[27m [27md[27mo[1B[19P[12Csleep 2[52C[K[1B[39P[12Cif [ -f "$LOG_FILE" ]; then[12C[K[1B[72P[16CCURR_SIZE=$(stat -f%z "$LOG_FILE" 2>/dev/null || echo 0)[K[1B[58P[16Cif [ "$CURR_SIZE" -ne "$LAST_SIZE" ]; then[K[1B[40P[20CLAST_SIZE=$CURR_SIZE[10C[K[1B[33P[20Ccd "$LOG_DIR"[24C[K[1B[38P[20Cgit add latest.log[14C[K[1B[72P[18C  if git rev-parse --verify HEAD >/dev/null 2>&1; then[K[1B[68P[22C  git commit --amend --no-edit >/dev/null 2>&1[K[1B[24P[20Celse[42C[K[1B[76P[14C          git commit -m "Live terminal output" >/dev/null 2>&1[K[1B[22P[20Cfi[46C[K[1B[66P[20Cgit push --force-with-lease -q >/dev/null 2>&1[K[1B[18P[16Cfi[54C[K[1B[14P[12Cfi[62C[K[1B[27m [27m [27m [27m [27m [27m [27m [27m [27md[27mo[27mn[27me[1B[27m [27m [27m [27m [27m)[27m [27m&[1B[27m [27m [27m [27m [27mW[27mA[27mT[27mC[27mH[27mE[27mR[27m_[27mP[27mI[27mD[27m=[27m$[27m![2B[27m [27m [27m [27m [27ms[27mc[27mr[27mi[27mp[27mt[27m [27m-[27mq[27m [27m-[27mF[27m [27m"[27m$[27mL[27mO[27mG[27m_[27mF[27mI[27mL[27mE[27m"[2B[27m [27m [27m [27m [27mk[27mi[27ml[27ml[27m [27m$[27mW[27mA[27mT[27mC[27mH[27mE[27mR[27m_[27mP[27mI[27mD[27m [27m2[27m>[27m/[27md[27me[27mv[27m/[27mn[27mu[27ml[27ml[1B[27m [27m [27m [27m [27mc[27md[27m [27m"[27m$[27mL[27mO[27mG[27m_[27mD[27mI[27mR[27m"[27m [27m&[27m&[27m [27mg[27mi[27mt[27m [27ma[27md[27md[27m [27ml[27ma[27mt[27me[27ms[27mt[27m.[27ml[27mo[27mg[27m [27m&[27m&[27m [27mg[27mi[27mt[27m [27mc[27mo[27mm[27mm[27mi[27mt[27m [27m-[27m-[27ma[27mm[27me[27mn[27md[27m [27m-[27m-[27mn[27mo[27m-[27me[27md[27mi[27mt[27m [27m>[27m/[27md[27me[27mv[27m/[27mn[27mu[27ml[27ml[27m [27m2[27m>[27m&[27m1[27m [27m&[27m& [27mg[27mi[27mt[27m [27mp[27mu[27ms[27mh[27m [27m-[27m-[27mf[27mo[27mr[27mc[27me[27m-[27mw[27mi[27mt[27mh[27m-[27ml[27me[27ma[27ms[27me[27m [27m-[27mq[27m [27m>[27m/[27md[27me[27mv[27m/[27mn[27mu[27ml[27ml[27m [27m2[27m>[27m&[27m1[1B[27m [27m [27m [27m [27me[27mx[27mi[27mt[1B[27mf[27mi[1B[27mE[27mO[27mF[2B[27ms[27mo[27mu[27mr[27mc[27me[27m [27m~[27m/[27m.[27mz[27ms[27mh[27mr[27mc[1B[K[?2004l
-[1m[7m%[27m[1m[0m                                                                                          [?2004l[0m[27m[24m[Jdavo937@davo937s-Air ~ % [K[?2004h
+[1m[7m%[27m[1m[0m                                                                                          [?2004l[0m[27m[24m[Jdavo937@davo937s-Air ~ % [K[?2004h[7msed -i '' '/if \[ -z "\$SCRIPT_RECORDING" \]; then/,/^fi$/d' ~/.z[7ms[7mhrc[27m[K
+[K
+[7mcat << 'EOF' >> ~/.zshrc[27m[K
+[7mLOG_DIR="$HOME/.terminal-logs"[27m[K
+[7mLOG_FILE="$LOG_DIR/latest.log"[27m[K
+[K
+[7mpreexec() {[27m[K
+[7m    LAST_CMD="$1"[27m[K
+[7m    exec 3>&1 4>&2[27m[K
+[7m    exec > >(tee "$LOG_FILE") 2>&1[27m[K
+[7m}[27m[K
+[K
+[7mprecmd() {[27m[K
+[7m    if [ -n "$LAST_CMD" ]; then[27m[K
+[7m        exec 1>&3 2>&4 3>&- 4>&-[27m[K
+[7m        sleep 0.1[27m[K
+[7m        ([27m[K
+[7m            printf "$ %s\n%s\n" "$LAST_CMD" "$(cat "$LOG_FILE")" > "$LOG_FILE"[27m[K
+[7m            cd "$LOG_DIR"[27m[K
+[7m            git add latest.log[27m[K
+[7m            if git rev-parse --verify HEAD >/dev/null 2>&1; then[27m[K
+[7m                git commit --amend --no-edit >/dev/null 2>&1[27m[K
+[7m            else[27m[K
+[7m                git commit -m "Latest output" >/dev/null 2>&1[27m[K
+[7m            fi[27m[K
+[7m            git push --force-with-lease -q >/dev/null 2>&1[27m[K
+[7m        ) &[27m[K
+[7m        unset LAST_CMD[27m[K
+[7m    fi[27m[K
+[7m}[27m[K
+[7mEOF[27m[K
+[K
+[7msource ~/.zshrc[27m[K
+[K
