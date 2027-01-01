@@ -75,4 +75,9 @@
 [2] 30844
 [0m[27m[24m[Jdavo937@davo937s-Air ~ % [K[?2004h
 [2]  + exit 128   ( printf "$ %s\n%s\n" "$LAST_CMD" "$(cat "$LOG_FILE")" > "$LOG_FILE"; cd ; gi)
-[0m[27m[24m[Jdavo937@davo937s-Air ~ % [Keecho hellp
+[0m[27m[24m[Jdavo937@davo937s-Air ~ % [Keecho hellp  p[?2004l
+[1m[7m%[27m[1m[0m                                                                                          help
+[2] 30957
+[0m[27m[24m[Jdavo937@davo937s-Air ~ % [K[?2004h
+[2]  + exit 128   ( printf "$ %s\n%s\n" "$LAST_CMD" "$(cat "$LOG_FILE")" > "$LOG_FILE"; cd ; gi)
+[0m[27m[24m[Jdavo937@davo937s-Air ~ % [K
