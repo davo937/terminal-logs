@@ -1,2 +1,2 @@
-$ hi
-zsh: command not found: hi
+$ echo help
+help
